@@ -1,4 +1,4 @@
-Dungeon Crawl Stone Soup 0.19.5 日本語版のwikiです。
+Dungeon Crawl Stone Soup(DCSS) 0.19.5 日本語版のwikiです。
 
 Crawl Wikiの記事構造を参考にしますが、全段訳すとかいうのは明らかに無理なので、データシート的な運用を目指します。  
 戦術や雑感などは他サイトに譲ります。  
