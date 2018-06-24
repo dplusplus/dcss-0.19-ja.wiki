@@ -7,6 +7,6 @@
     - [[アーティファクト]]
   - [[射出物]]
   - [[ワンド]]
-
+  - [[巻物]]
 
 [サイドバーを編集](https://github.com/dplusplus/dcss-0.19-ja/wiki/_Sidebar/_edit)
